@@ -1,0 +1,16 @@
+[project]
+id = "datahub-gh"
+name = "DataHub GH"
+
+[api]
+port = 54321
+
+[db]
+port = 54322
+
+[auth]
+site_url = "http://localhost:3000"
+additional_redirect_urls = ["http://localhost:3000/auth/callback"]
+
+[auth.external.google]
+enabled = false
